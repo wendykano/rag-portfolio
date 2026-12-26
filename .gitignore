@@ -11,3 +11,6 @@ wheels/
 
 # 由切塊程式產生，可重新產生
 data/chunks.json
+
+# 金鑰與環境變數，不可上傳
+.env
